@@ -83,11 +83,13 @@ flowchart TB
 
 ---
 
-## 📈 GitHub Activity
+## 📈 Engineering Highlights
 
-> *Tip: Most daily commits happen across private enterprise repositories (reflected in the contribution graph below).*
+| Metric / Pillar | Scope in Production |
+| :--- | :--- |
+| **Production Applications** | `10+` integrated corporate systems architected & operated end-to-end |
+| **Languages & Runtimes** | `TypeScript` · `JavaScript (Node.js)` · `Go 1.26` · `Python (FastAPI)` · `PHP 8` · `SQL` |
+| **Identity & Security** | Custom `OIDC IdP (RS256/JWKS)` · `FIDO2 Passkeys` · `AES-256-GCM` · `SHA-256 Hash Chain` · `LGPD/DSAR` |
+| **Real-Time & Systems** | Native Go Windows RMM Agent (`<20MB RAM`) · `WebSockets (WSS)` · `Redis Pub/Sub` · `PDO Unbuffered Streaming` |
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShuuraBr&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShuuraBr&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
+> *Most daily development happens inside private enterprise repositories — enable **Private Contributions** on GitHub's native contribution graph below to view overall activity.*
