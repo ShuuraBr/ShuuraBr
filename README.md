@@ -1,49 +1,84 @@
-# Hi, I'm Breno Mattos Vilela 👋
+<div align="center">
 
-**Systems Analyst · Software Architect · Full-Stack & Systems Engineer**  
-*Designing, building, and operating mission-critical enterprise ecosystems — from Go Windows agents and OIDC Identity Providers to real-time financial platforms and logistics intelligence.*
+# Breno Mattos Vilela
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Fastify](https://img.shields.io/badge/Fastify_5-000000?style=flat-square&logo=fastify&logoColor=white)](https://fastify.dev/)
-[![Go](https://img.shields.io/badge/Go_1.26-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
-[![Python](https://img.shields.io/badge/Python_FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
-[![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)](https://redis.io/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+**Senior Full-Stack Engineer · Software Architect · Systems & DevSecOps**
 
----
+*Designing, building, and operating mission-critical enterprise ecosystems end-to-end — from custom OIDC Identity Providers and native Go Windows agents to real-time financial and logistics platforms.*
 
-## 🧭 Sobre Mim / About Me
+<p>
+  <a href="https://www.linkedin.com/in/breno-mattos-vilela">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="README.pt-BR.md">
+    <img src="https://img.shields.io/badge/Idioma-Ler_em_Português_(BR)-00965E?style=for-the-badge" alt="Ler em Português" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to_Work-Remote_(Brazil_%26_Global)-0E2E9B?style=for-the-badge" alt="Open to Remote Work" />
+</p>
 
-Analista de Sistemas e Engenheiro Full-Stack focado em **arquitetura de software ponta a ponta**, segurança (**DevSecOps & LGPD**) e sistemas corporativos de alta disponibilidade.
+<sub>
+  📍 <strong>Brazil · Remote (UTC-3)</strong> &nbsp;|&nbsp;
+  🗣️ <strong>Languages:</strong> Portuguese (Native) · English (Intermediate) · Spanish (Intermediate)
+</sub>
 
-Arquitetei e coloquei em produção um **ecossistema integrado com 10+ aplicações corporativas** cobrindo Identidade Federada (OIDC IdP), RH/Folha com IA, Monitoramento Remoto de TI (RMM com agente nativo em Go), Tesouraria em tempo real, Planejamento/SLA, Inteligência Jurídica e Logística WMS/Frotas.
-
-> 🔒 *Por política de segurança, propriedade intelectual e conformidade LGPD, o código-fonte de produção permanece em repositórios privados. Abaixo estão os **Case Studies Arquiteturais** detalhando decisões técnicas, diagramas e problemas resolvidos em cada sistema.*
+</div>
 
 ---
 
-## 🏗️ Arquitetura do Ecossistema Corporativo
+## Executive Summary
+
+I am a **Senior Full-Stack Engineer** specializing in **TypeScript, Node.js, Next.js, React, SQL, and Go**, with hands-on ownership across the full software lifecycle — architecture, backend engineering, frontend UX, security hardening, and production operations.
+
+I architected and shipped an **integrated corporate ecosystem of 10+ production applications** covering Federated Identity (custom OIDC IdP), Remote IT Monitoring & Management (RMM with a native Go agent), Real-Time Treasury, SLA Workflows, Legal Intelligence, and High-Volume Logistics (WMS & Fleet).
+
+- **Full-Stack & Systems Ownership:** Comfortable moving from React/Next.js UI architecture down to Node.js/Fastify/Express APIs, SQL query tuning, WebSockets, Redis Pub/Sub, and native Go Windows services.
+- **Security & Compliance by Design:** Built a custom **OIDC Identity Provider (`RS256/JWKS` + PKCE)**, **FIDO2/WebAuthn Passkeys**, tamper-evident **SHA-256 hash-chain audit logs**, **AES-256-GCM** encrypted storage, and automated **LGPD/DSAR** governance.
+- **Production Performance Engineering:** Native Go agent running under **`20 MB RAM`** with SQLite offline store-and-forward, MySQL unbuffered chunked streaming for multi-million-row datasets, and real-time collaborative WebSocket engines.
+
+> 🔒 **Why are the source repositories private?**  
+> All 10 production systems run live in corporate environments under intellectual property and LGPD data-protection policies. Each system below is documented through an in-depth **Architecture Case Study** covering design decisions, trade-offs, security controls, and system diagrams.
+
+---
+
+## Featured Systems (Deep-Dive Case Studies)
+
+### 1. Spektr RMM Enterprise — Remote Monitoring, Patching & Self-Healing
+`Go 1.26` · `Fastify 5` · `Next.js 16` · `React 19` · `Redis` · `MySQL 8` · `WebSockets` · `SQLite`
+- Engineered a **native Windows agent in Go (`<20 MB RAM`)** using WMI, Win32/WTS remote desktop hooks, persistent WSS TLS telemetry, and a local SQLite store-and-forward queue for zero data loss offline.
+- Delivered 1-click software deployment & Winget patching, automated self-healing playbooks, predictive AI alerts, and omnichannel incident webhooks (WhatsApp, Teams, Slack).
+- 👉 **[Read Architecture Case Study](case-studies/01-spektr-rmm.md)**
+
+### 2. Corporate Portal & Custom OIDC Identity Provider
+`Next.js 16` · `TypeScript` · `Drizzle ORM` · `MySQL 8` · `Jose (JWKS)` · `WebAuthn` · `Vitest`
+- Designed a central **OpenID Connect Identity Provider (`RS256/JWKS`, PKCE)** federating authentication across the entire 10-app corporate suite, paired with **FIDO2 Passkeys** and QR/NFC Kiosk Mode with thermal receipt printing.
+- Built ERP synchronization + AI analytical workflows, **SHA-256 hash-chain** immutable audit trails, **AES-256-GCM** encrypted document vaults, and automated LGPD/DSAR retention policies.
+- 👉 **[Read Architecture Case Study](case-studies/02-enterprise-portal-oidc-idp.md)**
+
+### 3. Real-Time Treasury (DFC) & High-Volume WMS Heatmap
+`Node.js` · `Express 5` · `WebSockets (ws)` · `PHP 8` · `MySQL 8 (PDO Unbuffered Streaming)`
+- **Treasury / Cash Flow (DFC):** Direct cash-flow statements and multi-year rolling forecasts with **real-time multi-user budget cell collaboration** over WebSockets and resilient database failover.
+- **WMS Warehouse Heatmap:** Interactive warehouse thermal map (Aisles × Racks × Levels) streaming millions of inventory movements via **PDO unbuffered JSON chunked streaming** with flat memory usage, IP Guard, and 2FA OTP.
+- 👉 **[Treasury Case Study](case-studies/04-treasury-dfc-realtime.md)** &nbsp;·&nbsp; **[WMS Streaming Case Study](case-studies/05-wms-heatmap-streaming.md)**
+
+---
+
+## Enterprise Ecosystem Architecture
 
 ```mermaid
 flowchart TB
     IdP["Corporate Portal & OIDC IdP<br/>Next.js 16 · RS256 JWKS · FIDO2 Passkeys"]
 
-    subgraph Operations["Operações & Logística"]
+    subgraph Operations["Operations & Logistics"]
         AG["Dock Scheduling<br/>Express 5 · PDFKit · QR Code"]
         WMS["WMS Warehouse Heatmap<br/>PHP 8 · PDO Unbuffered Streaming"]
         FLEET["Fleet OTIF Control Tower<br/>Express 5 · Leaflet · OpenStreetMap"]
     end
 
-    subgraph Corporate["Gestão, Finanças & Compliance"]
+    subgraph Corporate["Finance, Governance & Experience"]
         PLAN["Central-Plan & NIP<br/>Next.js 16 · RBAC · SLA · OTP"]
         DFC["Treasury / Cash Flow (DFC)<br/>Express 5 · WebSockets Real-Time"]
         LEGAL["Legal Intelligence Radar<br/>Express 5 · Python FastAPI · Cron"]
-        CX["Customer Experience / NPS<br/>Express 5 · Chart.js · QR Totems"]
+        CX["Customer Experience (NPS)<br/>Express 5 · Chart.js · QR Totems"]
         DS["Corporate Design System<br/>Zero-Dep Node HTTP · 503 SVGs"]
     end
 
@@ -61,38 +96,41 @@ flowchart TB
 
 ---
 
-## 📂 Project READMEs & Architecture Case Studies (10 Sistemas em Produção)
+## Production Portfolio — All 10 Architecture Case Studies
 
-| # | Projeto | Stack Principal | Destaques de Engenharia | README / Case Study |
+| # | System | Core Stack | Engineering Focus | Case Study |
 | :-: | :--- | :--- | :--- | :---: |
-| **01** | **Spektr RMM Enterprise** | `Go 1.26`, `Fastify 5`, `Next.js 16`, `React 19`, `Redis`, `MySQL 8` | Agente Windows nativo (<20MB RAM), WebSocket persistente, fila offline SQLite, Patching Winget & App Store 1-clique, Self-Healing, RDP Win32/WTS, IA preditiva e webhooks (WhatsApp/Teams/Slack). | [Ler README →](case-studies/01-spektr-rmm.md) |
-| **02** | **Corporate Portal & OIDC IdP** | `Next.js 16`, `TypeScript`, `Drizzle ORM`, `MySQL 8`, `Jose`, `WebAuthn`, `Vitest` | Provedor de Identidade OIDC (RS256/JWKS), Passkeys FIDO2, Modo Totem QR/NFC + cupom térmico, Sync ERP + Motor Analítico IA, Auditoria Hash Chain SHA-256, anexos AES-256-GCM e compliance LGPD/DSAR. | [Ler README →](case-studies/02-enterprise-portal-oidc-idp.md) |
-| **03** | **Central-Plan & Módulo NIP** | `Next.js 16`, `Drizzle ORM`, `MySQL 8`, `Tailwind`, `PWA` | Esteira Kanban com cronômetro SLA, blindagem RBAC server-side (`proxy.ts` + JWT HttpOnly), Módulo NIP com geração de PDF A4 timbrado e assinatura de consentimento sem login via OTP por e-mail. | [Ler README →](case-studies/03-central-plan-workflow-sla.md) |
-| **04** | **Treasury & Cash Flow (DFC)** | `Node.js`, `Express 5`, `WebSockets (ws)`, `MySQL 8` | Demonstrativo de Fluxo de Caixa Direto, Rolling Forecast plurianual, colaboração em células orçamentárias em tempo real via WebSockets e failover resiliente de banco de dados. | [Ler README →](case-studies/04-treasury-dfc-realtime.md) |
-| **05** | **WMS Warehouse Heatmap** | `PHP 8`, `MySQL 8`, `PDO Unbuffered Stream`, `Vanilla JS` | Mapa térmico interativo de armazém (Ruas × Prédios × Níveis) transmitindo milhões de movimentações via **PDO Unbuffered JSON Chunked Streaming** sem estouro de RAM, com IP Guard + 2FA OTP. | [Ler README →](case-studies/05-wms-heatmap-streaming.md) |
-| **06** | **Agendamento de Docas** | `Node.js`, `Express 5`, `Zod 4`, `PDFKit`, `QRCode`, `Python` | Controle de pátio e recebimento de fornecedores com janelas inteligentes, passaporte digital PDF + QR Code para check-in na portaria e pipeline diário Python (ODS → XLSX). | [Ler README →](case-studies/06-dock-scheduling.md) |
-| **07** | **Mapa de Entregas (OTIF)** | `Node.js`, `Express 5`, `MySQL 8 Views`, `Leaflet 1.9`, `OSM` | Torre de controle de frotas em mapa interativo georreferenciado com indicadores OTIF, volume de notas/tonelagem, ranking de motoristas e carregamento paralelo de filtros. | [Ler README →](case-studies/07-fleet-otif-map.md) |
-| **08** | **Radar Jurídico (Escavador)** | `Express 5`, `Python FastAPI`, `MySQL 8`, `SQLite`, `Cron` | Monitoramento automatizado de Diários Oficiais e processos CNJ (API V2), deduplicação SHA-256, backend dual Node/FastAPI e alertas multicanal via SMTP + WhatsApp Webhooks. | [Ler README →](case-studies/08-legal-radar-escavador.md) |
-| **09** | **Experiência do Cliente (NPS)** | `Node.js`, `Express 5`, `MySQL 8`, `Chart.js 4`, `QRCode` | Totens e QR Codes dinâmicos de satisfação (NPS/CSAT) em 11 setores da jornada do cliente, ranking nominal de atendimento, alertas de detratores e anonimato LGPD. | [Ler README →](case-studies/09-customer-experience-nps.md) |
-| **10** | **Corporate Design System** | `Node.js Native HTTP (0 deps)`, `CSS Tokens`, `503 SVGs`, `OIDC PKCE` | Biblioteca visual corporativa com zero dependências externas em produção, FOCO Studio, catálogo de 503 ícones Lucide SVG, contraste WCAG 2.1 AA e autenticação OIDC PKCE. | [Ler README →](case-studies/10-corporate-design-system.md) |
+| **01** | **Spektr RMM Enterprise** | `Go 1.26`, `Fastify 5`, `Next.js 16`, `Redis`, `MySQL 8` | Native `<20MB` Windows agent, persistent WSS, SQLite offline queue, Winget patching, RDP & predictive AI. | [Read →](case-studies/01-spektr-rmm.md) |
+| **02** | **Corporate Portal & OIDC IdP** | `Next.js 16`, `TypeScript`, `Drizzle`, `Jose`, `WebAuthn`, `Vitest` | Custom OIDC IdP (`RS256/JWKS`), FIDO2 Passkeys, Kiosk QR/NFC, SHA-256 hash chain, AES-256-GCM & LGPD. | [Read →](case-studies/02-enterprise-portal-oidc-idp.md) |
+| **03** | **Central-Plan & NIP Module** | `Next.js 16`, `Drizzle ORM`, `MySQL 8`, `Tailwind`, `PWA` | Kanban SLA tracker, server-side RBAC (`HttpOnly` JWT), automated A4 PDF generation & passwordless OTP consent. | [Read →](case-studies/03-central-plan-workflow-sla.md) |
+| **04** | **Treasury & Cash Flow (DFC)** | `Node.js`, `Express 5`, `WebSockets (ws)`, `MySQL 8` | Direct cash flow, multi-year rolling forecast, real-time collaborative budget editing & resilient DB failover. | [Read →](case-studies/04-treasury-dfc-realtime.md) |
+| **05** | **WMS Warehouse Heatmap** | `PHP 8`, `MySQL 8`, `PDO Unbuffered Stream`, `Vanilla JS` | Interactive warehouse thermal map streaming millions of records with constant memory, IP Guard & 2FA OTP. | [Read →](case-studies/05-wms-heatmap-streaming.md) |
+| **06** | **Dock Scheduling** | `Node.js`, `Express 5`, `Zod 4`, `PDFKit`, `QRCode`, `Python` | Yard & supplier dock slots, digital PDF + QR gate passport and daily Python ETL pipeline (`ODS → XLSX`). | [Read →](case-studies/06-dock-scheduling.md) |
+| **07** | **Fleet OTIF Control Tower** | `Node.js`, `Express 5`, `MySQL 8 Views`, `Leaflet 1.9`, `OSM` | Georeferenced fleet map tracking OTIF KPIs, invoice/tonnage volume, driver ranking & parallel filter queries. | [Read →](case-studies/07-fleet-otif-map.md) |
+| **08** | **Legal Intelligence Radar** | `Express 5`, `Python FastAPI`, `MySQL 8`, `SQLite`, `Cron` | Automated gazette & CNJ lawsuit monitoring, SHA-256 deduplication, dual Node/FastAPI services & webhook alerts. | [Read →](case-studies/08-legal-radar-escavador.md) |
+| **09** | **Customer Experience (NPS)** | `Node.js`, `Express 5`, `MySQL 8`, `Chart.js 4`, `QRCode` | Dynamic QR/Kiosk NPS & CSAT capture across 11 journey touchpoints, detractor alerts & LGPD anonymization. | [Read →](case-studies/09-customer-experience-nps.md) |
+| **10** | **Corporate Design System** | `Node.js Native HTTP (0 deps)`, `CSS Tokens`, `503 SVGs`, `OIDC` | Zero-dependency production UI library, 503 Lucide SVG catalog, WCAG 2.1 AA contrast & OIDC PKCE auth. | [Read →](case-studies/10-corporate-design-system.md) |
 
 ---
 
-## 🔐 Segurança, Performance & Engenharia
+## Core Technical Stack
 
-- **Identidade & Criptografia:** OpenID Connect (IdP & RP com PKCE), Passkeys FIDO2/WebAuthn, JWT RS256/JWKS, Hash Chain SHA-256 para trilha de auditoria imutável, criptografia AES-256-GCM com rotação segura de chaves.
-- **Compliance & DevSecOps:** Governança LGPD/ANPD (DSAR, anonimização, expurgo automatizado), CSP, proteção anti-bot (Turnstile), sanitização XSS/SQLi, 12-Factor App, testes automatizados (Vitest + GitHub Actions).
-- **Sistemas & Performance:** Agentes nativos em Go, WebSockets de baixa latência, Redis Pub/Sub, MySQL Unbuffered Streaming, connection pooling resiliente e PWA offline-first.
-
----
-
-## 📈 Engineering Highlights
-
-| Metric / Pillar | Scope in Production |
+| Domain | Technologies Used in Production |
 | :--- | :--- |
-| **Production Applications** | `10+` integrated corporate systems architected & operated end-to-end |
-| **Languages & Runtimes** | `TypeScript` · `JavaScript (Node.js)` · `Go 1.26` · `Python (FastAPI)` · `PHP 8` · `SQL` |
-| **Identity & Security** | Custom `OIDC IdP (RS256/JWKS)` · `FIDO2 Passkeys` · `AES-256-GCM` · `SHA-256 Hash Chain` · `LGPD/DSAR` |
-| **Real-Time & Systems** | Native Go Windows RMM Agent (`<20MB RAM`) · `WebSockets (WSS)` · `Redis Pub/Sub` · `PDO Unbuffered Streaming` |
+| **Frontend & UI** | `TypeScript` · `Next.js 16` · `React 18/19` · `Tailwind CSS` · `PWA` · `Leaflet` · `Chart.js` · `WCAG 2.1 AA` |
+| **Backend & APIs** | `Node.js` · `Fastify 5` · `Express 5` · `Python (FastAPI)` · `PHP 8` · `WebSockets (WSS)` · `Zod` · `REST` |
+| **Systems & Automation** | `Go 1.26` · `Windows WMI / Win32 / WTS` · `SQLite (Store-and-Forward)` · `Cron / ETL Pipelines` |
+| **Data & Caching** | `MySQL 8` · `Drizzle ORM` · `Redis (Pub/Sub & Cache)` · `SQL Optimization` · `PDO Unbuffered Streaming` |
+| **Security & DevSecOps** | `OIDC (IdP/RP, PKCE)` · `JWT RS256/JWKS` · `FIDO2/WebAuthn` · `AES-256-GCM` · `SHA-256 Hash Chain` · `LGPD` · `Vitest` · `GitHub Actions` |
 
-> *Most daily development happens inside private enterprise repositories — enable **Private Contributions** on GitHub's native contribution graph below to view overall activity.*
+---
+
+## Let's Connect
+
+Open to **Senior Full-Stack Engineer**, **Tech Lead**, and **Software Architect** opportunities — **Remote (Brazil & International)**.
+
+<p>
+  <a href="https://www.linkedin.com/in/breno-mattos-vilela">
+    <img src="https://img.shields.io/badge/LinkedIn-breno--mattos--vilela-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
+</p>
